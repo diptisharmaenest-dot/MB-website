@@ -1,0 +1,6 @@
+export { default as AboutHero } from './Hero'
+export { default as CommunityManager } from './CommunityManager'
+export { default as WomenWhoCook } from './WomenWhoCook'
+export { default as WhatWeBelieve } from './WhatWeBelieve'
+export { default as TheTeam } from './TheTeam'
+export { default as CompanyClosing } from './CompanyClosing'
