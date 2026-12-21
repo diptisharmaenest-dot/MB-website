@@ -48,3 +48,6 @@ docs/exports/
 
 # TypeScript build cache
 *.tsbuildinfo
+
+# Local Netlify folder
+.netlify
