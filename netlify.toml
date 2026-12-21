@@ -9,6 +9,11 @@
   # Next.js 16 needs Node 20.9+
   NODE_VERSION = "22"
 
+# Next.js runtime (server pages, image CDN). Declared here so CLI and remote builds use it too,
+# not only builds from a linked Git repository.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
 # PREVIEW ONLY: keep the unfinished site out of search engines.
 # Remove this block when the site goes live on the real domain.
 [[headers]]
